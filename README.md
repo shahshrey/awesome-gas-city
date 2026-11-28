@@ -178,6 +178,7 @@ Official build packs share launch variables (`interaction_mode`, `review_mode`, 
 - [discord](https://github.com/gastownhall/gascity-packs/tree/main/discord) - A workspace-hosted Discord provider: bot token, interactions, and admin services under `.gc/services/discord/`. Do not load it beside the older `discord-intake` pack. `No license file`
 - [gc-mattermost-pack](https://github.com/Wldc4rd/gc-mattermost-pack) - Real-time agent-to-agent and agent-to-human chat over self-hosted Mattermost. `MIT`
 - [github](https://github.com/gastownhall/gascity-packs/tree/main/github) - GitHub App intake: signed webhooks, durable receipts, and addressed messages such as `@mayor`. `No license file`
+- [rex-gascity](https://github.com/docbobo/rex-gascity) - A self-installing runtime provider that runs Gas City agent sessions as native Rex panes instead of tmux panes, over Runtime Provider Protocol v0. `MIT`
 - [runtime-cloudflare](https://github.com/gastownhall/gascity-packs/tree/main/runtime-cloudflare) - A runtime executable that speaks the Runtime Provider Protocol and proxies sessions to a Cloudflare Worker. Ships on its own cadence, with no Go dependency on `gc`. `No license file`
 - [slack-channel](https://github.com/gastownhall/gascity-packs/tree/main/slack-channel) - A few named sessions share channels with distinct identities. No slash commands. `MIT`
 - [slack-full](https://github.com/gastownhall/gascity-packs/tree/main/slack-full) - Slash commands, modals, peer fanout, launcher-mode spawning, and multi-rig channel routing. `MIT`
