@@ -6,7 +6,9 @@ A curated list of packs, tools, guides, and talks for [Gas City](https://github.
 
 Gas City takes the machinery from Steve Yegge's [Gas Town](https://github.com/gastownhall/gastown) and turns it into configurable building blocks, so a team can define its own agent shape instead of accepting a fixed one. Julian Knutsen and Chris Sells built it; Yegge is lightly affiliated and did not write it. A factory here is configuration you own: agents (who), formulas (how), and orders (when), packaged as packs and pointed at repositories (rigs). Every unit of work is a durable bead.
 
-Surveyed October 15, 2026, against Gas City **v1.5.0** (October 5, 2026). This page keeps packs and tools built for reuse. Factories and tools shaped around one product are on the [Other](other.md) page.
+Surveyed October 15, 2026, and refreshed December 14, 2026, against Gas City **v1.5.2** (December 10, 2026). This page keeps packs and tools built for reuse. Factories and tools shaped around one product are on the [Other](other.md) page.
+
+v1.5.2 is a bridge release: one `gc` works with either bd 1.3.x or bd 1.4.x, and refuses a bd outside >= 1.3.0 and < 1.5.0. Moving to bd 1.4 is a one-way store migration, so upgrade gc first, then bd, and back up every store before bd 1.4 touches it. ([Release notes](https://github.com/gastownhall/gascity/releases/tag/v1.5.2))
 
 See [Contributing](#contributing).
 
@@ -80,7 +82,7 @@ Then run `gc import install`. A path with `.git//` selects a subdirectory. Local
 - [Guide index](https://gascity.com/guide/) - Product guides: [Build an AI Software Factory](https://gascity.com/guide/ai-software-factory/), [Reference architecture](https://gascity.com/guide/software-factory-reference-architecture/), [A factory in practice](https://gascity.com/guide/software-factory-examples/), [Beads with Jira, Linear, and GitHub Issues](https://gascity.com/guide/beads-with-jira-linear-github-issues/).
 - [The City Wire](https://blog.gascity.com/) - Release posts that double as feature tutorials: [1.3](https://blog.gascity.com/posts/gas-city-1-3-now-were-looping-with-gas/), [1.4](https://blog.gascity.com/posts/gas-city-1-4-the-view-from-the-factory-floor/), [Beads 1.3 and Gas City 1.5](https://blog.gascity.com/posts/beads-1-3-and-gas-city-1-5/).
 - [How Gas City Works](https://github.com/gastownhall/gascity/blob/main/docs/getting-started/how-gas-city-works.md) - The six primitives and the orchestrator, bead store, and event bus.
-- [Installation](https://github.com/gastownhall/gascity/blob/main/docs/getting-started/installation.md) - Homebrew installs `gc` plus tmux, jq, git, Dolt, flock, and Beads. `brew install gascity`.
+- [Installation](https://github.com/gastownhall/gascity/blob/main/docs/getting-started/installation.md) - Homebrew installs `gc` plus tmux, jq, git, Dolt, flock, and Beads. `brew install gascity`. The formula does not constrain the Beads version, so a plain `brew upgrade` can move bd to 1.4; `brew pin beads` keeps it on 1.3.x.
 - [Coming from Gas Town](https://github.com/gastownhall/gascity/blob/main/docs/getting-started/coming-from-gastown.md) - How mayor, polecat, crew, refinery, witness, deacon, and dog map onto configuration.
 - [Understanding Formulas](https://github.com/gastownhall/gascity/blob/main/docs/guides/understanding-formulas.md) - Formula v2, checks, retries, and why a formula without the v2 opt-in collapses into one bead.
 - [Formula spec v2](https://github.com/gastownhall/gascity/blob/main/docs/reference/specs/formula-spec-v2.md) - The specification.
@@ -104,7 +106,7 @@ Then run `gc import install`. A path with `.git//` selects a subdirectory. Local
 - [Standing Up Gas City](https://idvork.in/gas-city-home) - Igor Dvorkin. The scaffolder is the spec: run `gc init`, then customize. The most useful first-week write-up.
 - [The City Wrote This](https://idvork.in/gas-city-rig) - Igor Dvorkin. Building `gc` from HEAD, and what the first rig cost.
 - [Turning the Dark Factory Lights On](https://www.davesgroundtruth.com/turning-the-dark-factory-lights-on/) - David Koleczek (April 18, 2026). An early walkthrough of cities, rigs, and how Gas Town relates to Gas City.
-- [Tom Rochette's notes](https://tomrochette.com/agents/orchestration/gascity/) - Install notes current to 1.5, including Homebrew and Beads 1.3.1.
+- [Tom Rochette's notes](https://tomrochette.com/agents/orchestration/gascity/) - Install notes current to 1.5.2, including Homebrew and the move from Beads 1.3 to 1.4.
 - [Etienne Segal's notes](https://www.esegal.me/tooling/Gas-City---gascity-SDK) - A short tooling note.
 - [langlabs: gastownhall/gascity](https://langlabs.io/gastownhall/gascity) - Install, API, examples, and gotchas.
 - [Gas City: Multi Agent Orchestration SDK im Check 2026](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/gascity-orchestration-sdk-multi-agent-vibe-coding-2026) - A German overview.
